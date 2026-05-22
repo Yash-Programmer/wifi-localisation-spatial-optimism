@@ -1,0 +1,4 @@
+floor,samples,area_m2_approx,density_pts_per_m2,rssi_aps_detected,ftm_aps_detected
+ECS1stFloor,60364,75.855,795.7814250873377,6,6
+EOW3rdFloorDay2,63014,262.9106,239.67843061481736,6,6
+EOW5thFloor,51804,299.565,172.93074958690102,6,6

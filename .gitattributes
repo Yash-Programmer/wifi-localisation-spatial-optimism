@@ -1,0 +1,2 @@
+external[[:space:]]datasets/**/*.csv filter=lfs diff=lfs merge=lfs -text
+ESP32C3_WiFi_FTM_RSSI/**/*.csv filter=lfs diff=lfs merge=lfs -text

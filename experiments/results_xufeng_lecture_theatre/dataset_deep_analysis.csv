@@ -1,0 +1,2 @@
+floor,samples,rssi_features,ftm_features,rssi_min_dbm,rssi_max_dbm,ftm_raw_min,ftm_raw_max,ftm_dist_median_m,ftm_dist_p90_m
+lecture_theatre,7200,5,5,-76.0,-44.0,-920.0,19904.0,6.457,12.285

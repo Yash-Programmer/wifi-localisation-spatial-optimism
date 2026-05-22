@@ -1,0 +1,62 @@
+paths:
+  raw_data_path: ESP32C3_WiFi_FTM_RSSI/ESP32C3_WiFi_FTM_RSSI
+  processed_dir: data/processed
+  results_dir: experiments/results_bench
+  figures_dir: paper/figures_bench
+  tables_dir: paper/tables_bench
+
+schema:
+  id_col: sample_id
+  timestamp_col: relative_time_s
+  floor_col: floor
+  x_col: x
+  y_col: y
+  explicit_rssi_cols: []
+  explicit_ftm_cols: []
+  rssi_prefixes:
+    - rssi_ap_
+  ftm_prefixes:
+    - ftm_ap_
+  rtt_unit: ps
+
+preprocessing:
+  rssi_noise_floor_dbm: -105.0
+  coordinate_scale_m_per_unit: 1.0
+  min_valid_ftm_distance_m: 0.1
+  max_valid_ftm_distance_m: 200.0
+  enable_spatial_ftm_imputation: true
+  ftm_spatial_radius_m: 1.0
+  subsample_per_position: 25
+
+spatial_cv:
+  grid_sizes_m:
+    - 4.0
+  min_samples_per_block: 5
+  use_buffer: true
+  buffer_radius_m: 1.5
+
+random_cv:
+  n_repeats: 1
+  random_state: 42
+  match_spatial_fold_count: true
+  fallback_n_splits: 10
+  group_by_position: true
+
+models:
+  include_models:
+    - knn
+  inner_cv_splits: 3
+  n_iter_search: 10
+  random_state: 42
+  n_jobs: 1
+
+experiment:
+  modalities:
+    - ftm
+  target_cols:
+    - x
+    - y
+
+statistics:
+  bootstrap_iterations: 500
+  random_state: 42

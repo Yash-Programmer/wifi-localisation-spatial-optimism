@@ -1,0 +1,23 @@
+{
+  "config_path": "F:\\long-live-tinyML\\test4\\after run1 tranav\\experiments\\configs\\xufeng_office.yaml",
+  "raw_data_path": "F:\\long-live-tinyML\\test4\\after run1 tranav\\external datasets\\XuFeng WiFi_RSS_RTT_Dataset_for_Model_Selection-master\\WiFi_RSS_RTT_Dataset_for_Model_Selection-master\\data",
+  "excluded_floors": [
+    "corridor",
+    "lecture_theatre"
+  ],
+  "rows_loaded": 6480,
+  "rows_after_block_filtering_note": "Filtering is grid-size dependent; see fold_metrics n_train/n_test",
+  "rssi_feature_count": 5,
+  "ftm_feature_count": 5,
+  "modalities": [
+    "rssi",
+    "ftm",
+    "hybrid"
+  ],
+  "models": [
+    "knn",
+    "random_forest",
+    "xgboost",
+    "mlp"
+  ]
+}

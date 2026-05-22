@@ -1,0 +1,72 @@
+# ============================================================
+# .gitignore - spatial-wifi-indoor-localisation
+# KEEPS: experiment results, processed datasets, paper figures
+#        and tables (needed for reproducibility).
+# EXCLUDES: local environments, rebuildable artifacts, the LaTeX
+#           manuscript source, and the deprecated/ archive.
+# ============================================================
+
+# --- OS junk ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Editor / IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Python: environments, caches, build outputs ---
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- LaTeX manuscript: kept local, not part of the public repo ---
+latex/
+latex - Copy/
+depreciated/
+references.bib
+
+# --- LaTeX build artifacts (defensive) ---
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# --- Deprecated archive: kept local, not part of the public repo ---
+deprecated/
+
+# --- Local scratch / archives (never for submission) ---
+*.bak
+*.old
+*.tmp
+*.log
+*.zip

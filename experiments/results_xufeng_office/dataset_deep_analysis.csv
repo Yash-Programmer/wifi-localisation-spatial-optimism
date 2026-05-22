@@ -1,0 +1,2 @@
+floor,samples,rssi_features,ftm_features,rssi_min_dbm,rssi_max_dbm,ftm_raw_min,ftm_raw_max,ftm_dist_median_m,ftm_dist_p90_m
+office,6480,5,5,-84.0,-45.0,-10576.0,20813.0,6.009,13.048

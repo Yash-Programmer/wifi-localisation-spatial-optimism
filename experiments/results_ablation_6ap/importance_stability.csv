@@ -1,0 +1,7 @@
+grid_size_m,model_name,modality,spearman_rho,p_value,n_features
+4.0,random_forest,rssi,0.8285714285714287,0.04156268221574334,6
+4.0,xgboost,rssi,1.0,0.0,6
+4.0,random_forest,ftm,0.8285714285714287,0.04156268221574334,6
+4.0,xgboost,ftm,1.0,0.0,6
+4.0,random_forest,hybrid,0.8881118881118882,0.00011413359814618011,12
+4.0,xgboost,hybrid,0.965034965034965,3.88098529962746e-07,12

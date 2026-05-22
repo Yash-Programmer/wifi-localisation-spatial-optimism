@@ -1,0 +1,21 @@
+{
+  "config_path": "F:\\long-live-tinyML\\test4\\after run1 tranav\\experiments\\configs\\ablation_buffer_0.0m.yaml",
+  "raw_data_path": "F:\\long-live-tinyML\\test4\\after run1 tranav\\ESP32C3_WiFi_FTM_RSSI\\ESP32C3_WiFi_FTM_RSSI",
+  "excluded_floors": [
+    "EOW3rdFloorDay1"
+  ],
+  "rows_loaded": 175182,
+  "rows_after_block_filtering_note": "Filtering is grid-size dependent; see fold_metrics n_train/n_test",
+  "rssi_feature_count": 8,
+  "ftm_feature_count": 8,
+  "modalities": [
+    "rssi",
+    "ftm",
+    "hybrid"
+  ],
+  "models": [
+    "knn",
+    "random_forest",
+    "xgboost"
+  ]
+}

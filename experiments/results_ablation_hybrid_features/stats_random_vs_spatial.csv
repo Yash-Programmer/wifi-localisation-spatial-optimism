@@ -1,0 +1,16 @@
+grid_size_m,model_name,modality,test,statistic,p_value,cliffs_delta_spatial_vs_random
+4.0,knn,rssi,mannwhitneyu,31.0,1.2209314770282735e-14,0.9697265625
+4.0,random_forest,rssi,mannwhitneyu,276.0,6.259854256689057e-09,0.73046875
+4.0,xgboost,rssi,mannwhitneyu,188.0,8.380325664185605e-11,0.81640625
+4.0,knn,ftm,mannwhitneyu,73.0,1.4972218533679875e-13,0.9287109375
+4.0,random_forest,ftm,mannwhitneyu,223.0,4.921539387472411e-10,0.7822265625
+4.0,xgboost,ftm,mannwhitneyu,232.0,7.668725082173689e-10,0.7734375
+4.0,knn,hybrid,mannwhitneyu,21.0,6.618929840378776e-15,0.9794921875
+4.0,random_forest,hybrid,mannwhitneyu,211.0,2.7042083333439277e-10,0.7939453125
+4.0,random_forest,hybrid_drop2,mannwhitneyu,272.0,5.1965721259539856e-09,0.734375
+4.0,random_forest,hybrid_drop4,mannwhitneyu,208.0,2.3251325186503245e-10,0.796875
+4.0,random_forest,hybrid_drop6,mannwhitneyu,178.0,4.9867219375935806e-11,0.826171875
+4.0,xgboost,hybrid,mannwhitneyu,251.0,1.9255432433233692e-09,0.7548828125
+4.0,xgboost,hybrid_drop2,mannwhitneyu,196.0,1.264060994097622e-10,0.80859375
+4.0,xgboost,hybrid_drop4,mannwhitneyu,268.0,4.309833603522549e-09,0.73828125
+4.0,xgboost,hybrid_drop6,mannwhitneyu,267.0,4.112277760072711e-09,0.7392578125

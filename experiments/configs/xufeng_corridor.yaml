@@ -1,0 +1,65 @@
+# XuFeng Corridor: 56x1m, 114 positions, entirely NLOS, 5 APs
+paths:
+  raw_data_path: external datasets/XuFeng WiFi_RSS_RTT_Dataset_for_Model_Selection-master/WiFi_RSS_RTT_Dataset_for_Model_Selection-master/data
+  processed_dir: data/processed_xufeng_corridor
+  results_dir: experiments/results_xufeng_corridor
+  figures_dir: paper/figures_xufeng_corridor
+  tables_dir: paper/tables_xufeng_corridor
+schema:
+  id_col: sample_id
+  timestamp_col: relative_time_s
+  floor_col: floor
+  x_col: x
+  y_col: y
+  explicit_rssi_cols: []
+  explicit_ftm_cols: []
+  rssi_prefixes:
+  - rssi_ap_
+  ftm_prefixes:
+  - ftm_ap_
+  rtt_unit: mm
+preprocessing:
+  rssi_noise_floor_dbm: -105.0
+  coordinate_scale_m_per_unit: 1.0
+  min_valid_ftm_distance_m: 0.01
+  max_valid_ftm_distance_m: 100.0
+  enable_spatial_ftm_imputation: true
+  ftm_spatial_radius_m: 2.0
+  subsample_per_position: 15
+  floor_exclusions:
+  - lecture_theatre
+  - office
+spatial_cv:
+  grid_sizes_m:
+  - 2.0
+  - 4.0
+  min_samples_per_block: 15
+  use_buffer: true
+  buffer_radius_m: 1.0
+random_cv:
+  n_repeats: 2
+  random_state: 42
+  match_spatial_fold_count: true
+  fallback_n_splits: 10
+  group_by_position: true
+models:
+  include_models:
+  - knn
+  - random_forest
+  - xgboost
+  - mlp
+  inner_cv_splits: 3
+  n_iter_search: 15
+  random_state: 42
+  n_jobs: 3
+experiment:
+  modalities:
+  - rssi
+  - ftm
+  - hybrid
+  target_cols:
+  - x
+  - y
+statistics:
+  bootstrap_iterations: 2000
+  random_state: 42

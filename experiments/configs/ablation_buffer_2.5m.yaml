@@ -1,0 +1,62 @@
+# Buffer ablation: buffer_radius_m = 2.5m, grid = 4.0m
+paths:
+  raw_data_path: ESP32C3_WiFi_FTM_RSSI/ESP32C3_WiFi_FTM_RSSI
+  processed_dir: data/processed_ablation_buffer_2_5
+  results_dir: experiments/results_ablation_buffer_2_5
+  figures_dir: paper/figures_ablation_buffer_2_5
+  tables_dir: paper/tables_ablation_buffer_2_5
+schema:
+  id_col: sample_id
+  timestamp_col: relative_time_s
+  floor_col: floor
+  x_col: x
+  y_col: y
+  explicit_rssi_cols: []
+  explicit_ftm_cols: []
+  rssi_prefixes:
+  - rssi_ap_
+  ftm_prefixes:
+  - ftm_ap_
+  rtt_unit: ps
+preprocessing:
+  rssi_noise_floor_dbm: -105.0
+  coordinate_scale_m_per_unit: 1.0
+  min_valid_ftm_distance_m: 0.1
+  max_valid_ftm_distance_m: 200.0
+  enable_spatial_ftm_imputation: true
+  ftm_spatial_radius_m: 1.0
+  subsample_per_position: 15
+  floor_exclusions:
+  - EOW3rdFloorDay1
+spatial_cv:
+  grid_sizes_m:
+  - 4.0
+  min_samples_per_block: 20
+  use_buffer: true
+  buffer_radius_m: 2.5
+random_cv:
+  n_repeats: 2
+  random_state: 42
+  match_spatial_fold_count: true
+  fallback_n_splits: 10
+  group_by_position: true
+models:
+  include_models:
+  - knn
+  - random_forest
+  - xgboost
+  inner_cv_splits: 3
+  n_iter_search: 10
+  random_state: 42
+  n_jobs: 3
+experiment:
+  modalities:
+  - rssi
+  - ftm
+  - hybrid
+  target_cols:
+  - x
+  - y
+statistics:
+  bootstrap_iterations: 2000
+  random_state: 42

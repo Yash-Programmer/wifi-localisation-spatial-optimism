@@ -1,0 +1,10 @@
+grid_size_m,model_name,modality,test,statistic,p_value,cliffs_delta_spatial_vs_random
+4.0,knn,rssi,mannwhitneyu,40.0,2.107636825770172e-14,0.9609375
+4.0,random_forest,rssi,mannwhitneyu,258.0,2.6886143288241515e-09,0.748046875
+4.0,xgboost,rssi,mannwhitneyu,151.0,1.1919898809039356e-11,0.8525390625
+4.0,knn,ftm,mannwhitneyu,55.0,5.179902889902498e-14,0.9462890625
+4.0,random_forest,ftm,mannwhitneyu,245.0,1.4430793098006724e-09,0.7607421875
+4.0,xgboost,ftm,mannwhitneyu,241.0,1.1892392247053912e-09,0.7646484375
+4.0,knn,hybrid,mannwhitneyu,31.0,1.2209314770282735e-14,0.9697265625
+4.0,random_forest,hybrid,mannwhitneyu,223.0,4.921539387472411e-10,0.7822265625
+4.0,xgboost,hybrid,mannwhitneyu,252.0,2.0199509729098884e-09,0.75390625

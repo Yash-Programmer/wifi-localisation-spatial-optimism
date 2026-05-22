@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ftm-spatial-overfitting"
+version = "0.1.0"
+description = "Leakage-safe evaluation pipeline for Wi-Fi FTM vs RSSI spatial generalization"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "scipy>=1.13",
+  "scikit-learn>=1.5",
+  "matplotlib>=3.9",
+  "seaborn>=0.13",
+  "pyyaml>=6.0",
+  "tqdm>=4.66",
+  "joblib>=1.4",
+  "pyarrow>=16.0",
+  "xgboost>=2.1",
+  "statsmodels>=0.14",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2",
+]
+
+[project.scripts]
+ftm-spatial-run = "ftm_spatial_overfitting.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

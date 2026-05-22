@@ -1,0 +1,4 @@
+floor,samples,rssi_features,ftm_features,rssi_min_dbm,rssi_max_dbm,ftm_raw_min,ftm_raw_max,ftm_dist_median_m,ftm_dist_p90_m
+ECS1stFloor,60364,8,8,-80.0,-29.0,87984.0,412289.0,28.695009858042496,38.232082480052995
+EOW3rdFloorDay2,63014,8,8,-89.0,-23.0,101750.0,468531.0,38.473565304972,53.11797718958499
+EOW5thFloor,51804,8,8,-89.0,-22.0,100324.0,646700.0,44.060047863573,61.5257915808011
